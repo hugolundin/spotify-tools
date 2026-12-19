@@ -6,7 +6,7 @@ from urllib.parse import urljoin, urlparse
 import spotipy
 
 SPOTIFY_LIKED_SONGS = "Liked Songs"
-SPOTIFY_REDIRECT_URI = "http://localhost:8000"
+SPOTIFY_REDIRECT_URI = "http://127.0.0.1:8000"
 
 SPOTIFY_SCOPE = (
     "user-library-read,"
